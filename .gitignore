@@ -1,0 +1,15 @@
+# MPLAB X
+dist/
+build/
+*.cof
+*.elf
+*.map
+*.log
+
+# Proteus temporales
+*.bak
+*.tmp
+
+# OS
+Thumbs.db
+.DS_Store
